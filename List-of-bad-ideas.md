@@ -8,6 +8,10 @@ The way we distribute and run software is fundamentally broken. This is a really
 
 IPv4, NAT, cloud computing, etc., they all have to go. Talk about why and how.
 
+### Object-oriented programming culture
+
+Oh boy...
+
 ### Coding at the wrong level of abstraction
 
 * half of everything that's done in C or C++
